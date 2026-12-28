@@ -11,9 +11,9 @@
         "name": "Capibara Traductor",
         "packageName": "eu.kanade.tachiyomi.extension.es.capibarahub",
         "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/Proxy-E23/M-Repo@beta-repo/apk/tachiyomi-es.capibarahub-v1.6.16.apk",
+          "apkUrl": "https://cdn.jsdelivr.net/gh/Proxy-E23/extensions@manga-beta/apk/tachiyomi-es.capibarahub-v1.6.16.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/Proxy-E23/extensions-source@beta/src/es/capibarahub/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://raw.githubusercontent.com/Proxy-E23/M-Repo/beta-repo/jar/tachiyomi-es.capibarahub-v1.6.16.jar"
+          "jarUrl": "https://raw.githubusercontent.com/Proxy-E23/extensions/manga-beta/jar/tachiyomi-es.capibarahub-v1.6.16.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106016",
