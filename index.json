@@ -11,9 +11,9 @@
         "name": "Capibara Traductor",
         "packageName": "eu.kanade.tachiyomi.extension.es.capibarahub",
         "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/Proxy-E23/M-Repo@repo/apk/tachiyomi-es.capibarahub-v1.6.17.apk",
+          "apkUrl": "https://cdn.jsdelivr.net/gh/Proxy-E23/extensions@manga/apk/tachiyomi-es.capibarahub-v1.6.17.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/Proxy-E23/extensions-source@main/src/es/capibarahub/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://raw.githubusercontent.com/Proxy-E23/M-Repo/repo/jar/tachiyomi-es.capibarahub-v1.6.17.jar"
+          "jarUrl": "https://raw.githubusercontent.com/Proxy-E23/extensions/manga/jar/tachiyomi-es.capibarahub-v1.6.17.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106017",
@@ -32,9 +32,9 @@
         "name": "Plot Twist No Fansub",
         "packageName": "eu.kanade.tachiyomi.extension.es.plottwistnofansub",
         "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/Proxy-E23/M-Repo@repo/apk/tachiyomi-es.plottwistnofansub-v1.6.1.apk",
+          "apkUrl": "https://cdn.jsdelivr.net/gh/Proxy-E23/extensions@manga/apk/tachiyomi-es.plottwistnofansub-v1.6.1.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/Proxy-E23/extensions-source@main/src/es/plottwistnofansub/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://raw.githubusercontent.com/Proxy-E23/M-Repo/repo/jar/tachiyomi-es.plottwistnofansub-v1.6.1.jar"
+          "jarUrl": "https://raw.githubusercontent.com/Proxy-E23/extensions/manga/jar/tachiyomi-es.plottwistnofansub-v1.6.1.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106001",
