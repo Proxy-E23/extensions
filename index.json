@@ -111,12 +111,12 @@
         "name": "MediaFire",
         "packageName": "eu.kanade.tachiyomi.animeextension.all.mediafire",
         "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/Proxy-E23/extensions@anime/apk/aniyomi-all.mediafire-v16.40.apk",
+          "apkUrl": "https://cdn.jsdelivr.net/gh/Proxy-E23/extensions@anime/apk/aniyomi-all.mediafire-v16.41.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/Proxy-E23/extensions@anime/icon/eu.kanade.tachiyomi.animeextension.all.mediafire.png"
         },
         "extensionLib": "16",
-        "versionCode": "40",
-        "versionName": "16.40",
+        "versionCode": "41",
+        "versionName": "16.41",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
